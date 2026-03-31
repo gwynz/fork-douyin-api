@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep \":$\")",
+      "Bash(docker build:*)",
+      "Bash(docker run:*)",
+      "Bash(sed -i 's/\\\\r$//' start.sh)",
+      "Bash(docker rm:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
